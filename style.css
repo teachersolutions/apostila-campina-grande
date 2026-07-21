@@ -1,0 +1,1025 @@
+/* ======================================== */
+/* CONFIGURAÇÕES GERAIS                     */
+/* ======================================== */
+
+/* Remove espaçamentos automáticos e facilita o controle dos tamanhos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cria uma rolagem suave ao clicar nos links do menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Variáveis com as principais cores do site */
+:root {
+    --azul-escuro: #0b2454;
+    --azul-principal: #123b8f;
+    --azul-claro: #0d4db3;
+    --dourado: #d7aa45;
+    --creme: #f7f4ed;
+    --branco: #ffffff;
+    --texto: #16213a;
+    --texto-claro: #586174;
+    --borda: #e5dfd3;
+    --verde-whatsapp: #168a46;
+}
+
+/* Configuração principal do corpo do site */
+body {
+    background-color: var(--creme);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+/* Remove a linha padrão dos links */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Faz botões e campos usarem a mesma fonte do site */
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ======================================== */
+/* CABEÇALHO                                */
+/* ======================================== */
+
+.cabecalho {
+    width: 100%;
+    height: 88px;
+
+    /* Coloca os elementos um ao lado do outro */
+    display: flex;
+
+    /* Alinha os elementos verticalmente */
+    align-items: center;
+
+    /* Cria espaço entre a logo, o menu e o botão */
+    justify-content: space-between;
+
+    padding: 0 5%;
+
+    background-color: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--borda);
+
+    /* Mantém o cabeçalho visível durante a rolagem */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Nome Teacher Solutions */
+.logo {
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+/* Destaca a palavra Teacher */
+.logo strong {
+    color: var(--azul-principal);
+    font-weight: 800;
+}
+
+/* Organiza os links do menu lado a lado */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+/* Estilização dos links do menu */
+.menu a {
+    padding: 31px 4px 26px;
+    border-bottom: 3px solid transparent;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse nos links */
+.menu a:hover {
+    color: var(--azul-claro);
+    border-bottom-color: var(--azul-claro);
+}
+
+/* Botão do WhatsApp presente no cabeçalho */
+.botao-whatsapp-cabecalho {
+    padding: 13px 20px;
+
+    color: var(--azul-principal);
+    background-color: transparent;
+
+    border: 2px solid var(--azul-principal);
+    border-radius: 10px;
+
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse no botão */
+.botao-whatsapp-cabecalho:hover {
+    color: var(--branco);
+    background-color: var(--azul-principal);
+    transform: translateY(-2px);
+}
+
+
+/* ======================================== */
+/* PRIMEIRA SEÇÃO                           */
+/* ======================================== */
+
+.secao-principal {
+    width: 100%;
+    max-width: 1500px;
+    min-height: 700px;
+
+    margin: 0 auto;
+    padding: 65px 5% 50px;
+
+    /* Divide a seção em duas colunas */
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+
+    align-items: center;
+    gap: 50px;
+
+    overflow: hidden;
+}
+
+/* Limita a largura dos textos principais */
+.apresentacao {
+    max-width: 720px;
+}
+
+/* Pequeno texto em azul acima dos títulos */
+.texto-destaque {
+    margin-bottom: 15px;
+
+    color: var(--azul-principal);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Título principal */
+.apresentacao h1 {
+    margin-bottom: 20px;
+
+    color: var(--azul-escuro);
+
+    font-size: 64px;
+    line-height: 1.03;
+    letter-spacing: -3px;
+}
+
+/* Destaca o nome Campina Grande */
+.apresentacao h1 span {
+    display: block;
+    color: var(--azul-claro);
+}
+
+/* Subtítulo com as disciplinas */
+.apresentacao h2 {
+    margin-bottom: 14px;
+
+    color: #323948;
+
+    font-size: 27px;
+    line-height: 1.3;
+}
+
+/* Descrição da apostila */
+.descricao-principal {
+    max-width: 650px;
+    margin-bottom: 18px;
+
+    color: #414959;
+
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* Selo de material completo */
+.selo {
+    display: inline-block;
+
+    margin-bottom: 20px;
+    padding: 9px 14px;
+
+    color: #a4761d;
+    background-color: #fffaf0;
+
+    border: 1px solid #dbbb75;
+    border-radius: 9px;
+
+    font-weight: bold;
+}
+
+/* Botão principal da primeira seção */
+.botao-principal {
+    width: 100%;
+    max-width: 390px;
+    min-height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 28px;
+
+    color: var(--branco);
+    background: linear-gradient(
+        110deg,
+        var(--azul-principal),
+        var(--azul-claro)
+    );
+
+    border-radius: 11px;
+
+    font-size: 23px;
+    font-weight: 800;
+
+    box-shadow: 0 12px 25px rgba(18, 59, 143, 0.22);
+    transition: 0.2s;
+}
+
+/* Efeito no botão principal */
+.botao-principal:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 30px rgba(18, 59, 143, 0.3);
+}
+
+/* Texto abaixo do botão */
+.atendimento {
+    margin-top: 14px;
+    color: #3d4658;
+    font-size: 15px;
+}
+
+/* Adiciona um símbolo antes do texto */
+.atendimento::before {
+    content: "✓";
+    margin-right: 8px;
+    color: var(--verde-whatsapp);
+    font-weight: bold;
+}
+
+
+/* ======================================== */
+/* REPRESENTAÇÃO DA APOSTILA                */
+/* ======================================== */
+
+/* Área que segura o desenho da apostila */
+.area-apostila {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Cria sensação de profundidade */
+    perspective: 1000px;
+}
+
+/* Capa da apostila */
+.capa-apostila {
+    width: 365px;
+    height: 520px;
+
+    padding: 85px 35px 35px;
+
+    position: relative;
+    overflow: hidden;
+
+    color: var(--branco);
+    background: linear-gradient(
+        145deg,
+        #0d4a98,
+        #071f49 72%
+    );
+
+    border: 1px solid #1b559b;
+    border-radius: 4px 10px 10px 4px;
+
+    box-shadow: 20px 28px 40px rgba(20, 31, 55, 0.28);
+
+    transform: rotateY(-6deg) rotateZ(-1deg);
+
+    /* Animação de movimento suave */
+    animation: movimento-apostila 5s ease-in-out infinite;
+}
+
+/* Cria linhas decorativas na capa */
+.capa-apostila::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.18;
+
+    background-image:
+        linear-gradient(
+            var(--dourado) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            var(--dourado) 1px,
+            transparent 1px
+        );
+
+    background-size: 36px 36px;
+}
+
+/* Cria uma faixa dourada diagonal */
+.capa-apostila::after {
+    content: "";
+
+    width: 600px;
+    height: 8px;
+
+    position: absolute;
+    left: -115px;
+    bottom: 28px;
+
+    background-color: var(--dourado);
+    transform: rotate(-44deg);
+}
+
+/* Caixa clara dentro da capa */
+.capa-apostila > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Organiza o conteúdo interno da capa */
+.capa-apostila {
+    text-align: center;
+}
+
+/* Nome da marca na capa */
+.marca-capa {
+    margin-bottom: 18px;
+
+    color: var(--dourado);
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Título da capa */
+.capa-apostila h2 {
+    margin-bottom: 5px;
+
+    font-size: 25px;
+    line-height: 1.1;
+}
+
+/* Nome Campina Grande na capa */
+.capa-apostila h3 {
+    margin-bottom: 25px;
+
+    color: #efc76f;
+
+    font-size: 31px;
+    line-height: 1.1;
+}
+
+/* Disciplinas da capa */
+.capa-apostila p:not(.marca-capa) {
+    margin-bottom: 22px;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+/* Nome do autor */
+.capa-apostila small {
+    color: #d7dfed;
+    font-weight: bold;
+}
+
+/* Animação de flutuação da apostila */
+@keyframes movimento-apostila {
+
+    0%,
+    100% {
+        transform:
+            rotateY(-6deg)
+            rotateZ(-1deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotateY(-6deg)
+            rotateZ(-1deg)
+            translateY(-7px);
+    }
+}
+
+
+/* ======================================== */
+/* BENEFÍCIOS                               */
+/* ======================================== */
+
+.beneficios {
+    width: 100%;
+    max-width: 1350px;
+
+    margin: 0 auto 100px;
+    padding: 0 4%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Cada cartão de benefício */
+.beneficio {
+    padding: 25px;
+
+    background-color: rgba(255, 255, 255, 0.65);
+
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse */
+.beneficio:hover {
+    background-color: var(--branco);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(30, 41, 60, 0.08);
+}
+
+/* Título do benefício */
+.beneficio h2 {
+    margin-bottom: 8px;
+
+    color: var(--azul-escuro);
+
+    font-size: 20px;
+}
+
+/* Descrição do benefício */
+.beneficio p {
+    color: var(--texto-claro);
+    font-size: 15px;
+}
+
+
+/* ======================================== */
+/* CONTEÚDOS DA APOSTILA                    */
+/* ======================================== */
+
+.secao-conteudo {
+    padding: 100px 5% 110px;
+    background-color: var(--branco);
+}
+
+/* Título centralizado da seção */
+.titulo-secao {
+    max-width: 760px;
+
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.titulo-secao h2 {
+    margin-bottom: 18px;
+
+    color: var(--azul-escuro);
+
+    font-size: 50px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.titulo-secao > p:last-child {
+    color: var(--texto-claro);
+
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Organiza os cartões das disciplinas */
+.lista-disciplinas {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Cartão de cada disciplina */
+.disciplina {
+    min-height: 240px;
+
+    padding: 30px 25px;
+
+    background-color: var(--branco);
+
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+
+    box-shadow: 0 8px 20px rgba(25, 35, 55, 0.04);
+
+    transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse no cartão */
+.disciplina:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--dourado);
+
+    box-shadow: 0 14px 30px rgba(25, 35, 55, 0.1);
+}
+
+/* Número de cada disciplina */
+.disciplina span {
+    color: var(--dourado);
+
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+/* Nome da disciplina */
+.disciplina h3 {
+    margin: 20px 0 12px;
+
+    color: var(--azul-escuro);
+
+    font-size: 21px;
+}
+
+/* Descrição da disciplina */
+.disciplina p {
+    color: var(--texto-claro);
+    line-height: 1.6;
+}
+
+
+/* ======================================== */
+/* SEÇÃO SOBRE A TEACHER SOLUTIONS          */
+/* ======================================== */
+
+.secao-sobre {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: 110px 5%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 100px;
+}
+
+/* Título da seção */
+.secao-sobre h2 {
+    color: var(--azul-escuro);
+
+    font-size: 48px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+/* Parágrafos da seção */
+.secao-sobre > div:last-child {
+    color: var(--texto-claro);
+
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.secao-sobre > div:last-child p {
+    margin-bottom: 18px;
+}
+
+/* Destaca o nome do autor */
+.secao-sobre strong {
+    color: var(--azul-escuro);
+}
+
+
+/* ======================================== */
+/* SEÇÃO DE COMPRA E FORMULÁRIO             */
+/* ======================================== */
+
+.secao-compra {
+    padding: 100px 5%;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+
+    align-items: center;
+    gap: 90px;
+
+    color: var(--branco);
+    background-color: var(--azul-escuro);
+}
+
+/* Área com as informações da compra */
+.informacoes-compra {
+    width: 100%;
+    max-width: 580px;
+
+    justify-self: end;
+}
+
+/* Altera a cor do pequeno título nesta seção */
+.informacoes-compra .texto-destaque {
+    color: #efc76f;
+}
+
+/* Título da área de compra */
+.informacoes-compra h2 {
+    margin-bottom: 20px;
+
+    font-size: 50px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+/* Descrição da compra */
+.informacoes-compra > p:not(.texto-destaque) {
+    color: #d4dced;
+
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+/* Lista de benefícios do atendimento */
+.informacoes-compra ul {
+    margin-top: 28px;
+    list-style: none;
+}
+
+/* Cada item da lista */
+.informacoes-compra li {
+    margin-bottom: 15px;
+}
+
+/* Símbolo antes de cada item */
+.informacoes-compra li::before {
+    content: "✓";
+
+    margin-right: 10px;
+
+    color: #efc76f;
+    font-weight: bold;
+}
+
+
+/* ======================================== */
+/* FORMULÁRIO                               */
+/* ======================================== */
+
+.formulario {
+    width: 100%;
+    max-width: 590px;
+
+    padding: 38px;
+
+    color: var(--texto);
+    background-color: var(--branco);
+
+    border-radius: 20px;
+
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* Título do formulário */
+.formulario h2 {
+    margin-bottom: 8px;
+
+    color: var(--azul-escuro);
+
+    font-size: 28px;
+}
+
+/* Texto abaixo do título */
+.formulario > p {
+    margin-bottom: 25px;
+    color: var(--texto-claro);
+}
+
+/* Nome de cada campo */
+.formulario label {
+    display: block;
+
+    margin: 17px 0 8px;
+
+    color: #333c4f;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Campos de nome, telefone e e-mail */
+.formulario input {
+    width: 100%;
+    height: 52px;
+
+    padding: 0 15px;
+
+    color: var(--texto);
+    background-color: var(--branco);
+
+    border: 1px solid #cbcfd7;
+    border-radius: 9px;
+
+    outline: none;
+}
+
+/* Efeito quando o usuário clica no campo */
+.formulario input:focus {
+    border-color: var(--azul-claro);
+
+    box-shadow: 0 0 0 3px rgba(13, 77, 179, 0.12);
+}
+
+/* Botão do formulário */
+.formulario button {
+    width: 100%;
+    min-height: 58px;
+
+    margin-top: 24px;
+
+    color: var(--branco);
+    background-color: var(--verde-whatsapp);
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Efeito no botão do formulário */
+.formulario button:hover {
+    background-color: #0f7639;
+    transform: translateY(-2px);
+}
+
+/* Aviso abaixo do botão */
+.formulario small {
+    display: block;
+
+    margin-top: 14px;
+
+    color: #737a88;
+
+    line-height: 1.45;
+    text-align: center;
+}
+
+
+/* ======================================== */
+/* RODAPÉ                                   */
+/* ======================================== */
+
+.rodape {
+    padding: 45px 5%;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+
+    align-items: center;
+    gap: 20px;
+
+    color: #aebbd2;
+    background-color: #071b3f;
+
+    font-size: 14px;
+}
+
+/* Logo do rodapé */
+.logo-rodape {
+    color: var(--branco);
+    font-size: 20px;
+}
+
+.logo-rodape strong {
+    color: #6d9df1;
+}
+
+/* Alinha o último texto à direita */
+.rodape p:last-child {
+    text-align: right;
+}
+
+
+/* ======================================== */
+/* ADAPTAÇÃO PARA TABLETS                   */
+/* ======================================== */
+
+@media (max-width: 980px) {
+
+    /* Esconde o menu para aumentar o espaço */
+    .menu {
+        display: none;
+    }
+
+    /* Coloca o texto e a apostila um embaixo do outro */
+    .secao-principal {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .apresentacao {
+        margin: 0 auto;
+    }
+
+    /* Centraliza o botão principal */
+    .botao-principal {
+        margin: 0 auto;
+    }
+
+    /* Coloca os benefícios em duas colunas */
+    .beneficios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Coloca as disciplinas em duas colunas */
+    .lista-disciplinas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Coloca a seção sobre em uma coluna */
+    .secao-sobre {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* Coloca informações e formulário um abaixo do outro */
+    .secao-compra {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .informacoes-compra {
+        justify-self: start;
+    }
+
+    .formulario {
+        margin: 0 auto;
+    }
+
+    /* Organiza o rodapé em uma coluna */
+    .rodape {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .rodape p:last-child {
+        text-align: center;
+    }
+}
+
+
+/* ======================================== */
+/* ADAPTAÇÃO PARA CELULARES                 */
+/* ======================================== */
+
+@media (max-width: 620px) {
+
+    /* Diminui o cabeçalho */
+    .cabecalho {
+        height: 72px;
+        padding: 0 18px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    /* Diminui o botão do cabeçalho */
+    .botao-whatsapp-cabecalho {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    /* Ajusta os espaçamentos da primeira seção */
+    .secao-principal {
+        min-height: auto;
+        padding: 48px 20px 30px;
+        gap: 25px;
+    }
+
+    /* Diminui o título principal */
+    .apresentacao h1 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .apresentacao h2 {
+        font-size: 20px;
+    }
+
+    .descricao-principal {
+        font-size: 17px;
+    }
+
+    .botao-principal {
+        min-height: 62px;
+        font-size: 20px;
+    }
+
+    /* Diminui a representação da apostila */
+    .area-apostila {
+        min-height: 450px;
+        transform: scale(0.8);
+        margin: -20px 0;
+    }
+
+    /* Mostra os benefícios em uma coluna */
+    .beneficios {
+        grid-template-columns: 1fr;
+        margin-bottom: 70px;
+    }
+
+    /* Diminui os espaçamentos das seções */
+    .secao-conteudo,
+    .secao-sobre,
+    .secao-compra {
+        padding: 75px 20px;
+    }
+
+    /* Diminui os títulos */
+    .titulo-secao h2,
+    .secao-sobre h2,
+    .informacoes-compra h2 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    /* Mostra as disciplinas em uma coluna */
+    .lista-disciplinas {
+        grid-template-columns: 1fr;
+    }
+
+    .disciplina {
+        min-height: auto;
+    }
+
+    .secao-sobre {
+        gap: 25px;
+    }
+
+    /* Diminui os espaços internos do formulário */
+    .formulario {
+        padding: 27px 20px;
+    }
+
+    .formulario h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* ======================================== */
+/* ACESSIBILIDADE                           */
+/* ======================================== */
+
+/* Desativa as animações caso o usuário tenha essa preferência */
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
